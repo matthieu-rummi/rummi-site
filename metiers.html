@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rummi · Métiers</title>
+<meta name="description" content="Rummi est pensé pour les métiers de service : coiffeurs, barbiers, plombiers, garagistes, esthéticiennes, électriciens.">
+<meta property="og:title" content="Rummi · Métiers">
+<meta property="og:description" content="Relax, ton équipe marketing est en pilote automatique. 3 publications par semaine, dès 49 € par mois.">
+<meta property="og:image" content="https://rummi.fr/film/film3-fin.jpg">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="img/rummi-logo.png">
+<!-- impeccable-disable overused-font: Instrument Sans est la police de l'Espace client de Rummi, imposée par le brief (note du site, §5). -->
+<!-- impeccable-disable repeated-container-text: « Fait pour toi » au-dessus de chaque poste est la copie demandée du menu de SWIPEBY (note du site, §8). -->
+<!-- impeccable-disable italic-serif-display: un mot en Instrument Serif italique dans chaque titre est demandé par le brief (la touche de Blaze, note du site §2 et §5). -->
+<!-- impeccable-disable oversized-h1: l'ouverture est une affiche sur le film, comme chez Blaze ; le titre de Matthieu est donné mot pour mot. -->
+<!-- impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. -->
+<!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
+<!-- Passe 2 du site commercial (14/12/2026). Page autonome : ses polices, ses images et son film sont dans ce dossier.
+     Seuls appels extérieurs : trois écritures manuscrites chez Google Fonts (sous-ensemble de caractères) et GSAP chez cdnjs. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Covered+By+Your+Grace&family=Rock+Salt&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%C3%A0%C3%A2%C3%A7%C3%A9%C3%A8%C3%AA%C3%AE%C3%B4%C3%B90123456789%20%2C.%27%3A%C2%B7%E2%80%99%21%3F-">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@1&family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
+<script>document.documentElement.classList.add('js'); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+</head>
+<body class="page page--clair">
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 2.5C6.8 2.5 2.5 6.6 2.5 11.8c0 5.1 4.2 9.7 9.3 9.7 1 0 1.6-.7 1.6-1.6 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7h2c3.1 0 5.4-2.4 5.4-5.4 0-4.4-4.3-7.9-9.5-7.9Z"/><path d="M7.4 11.2h.01M9.6 7.2h.01M14.2 6.6h.01M17.4 9.8h.01"/></symbol>
+  <symbol id="i-bulle" viewBox="0 0 24 24"><path d="M7.9 20.2A9 9 0 1 0 3.8 16.1L2.5 21.5Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+  <symbol id="i-porte-voix" viewBox="0 0 24 24"><path d="m3 10.5 15-5v13l-15-5Z"/><path d="M18 9.2a3 3 0 0 1 0 5.6"/><path d="M7.5 15.2 8.6 20h3.2l-1.1-4"/></symbol>
+  <symbol id="i-epingle" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-courbe" viewBox="0 0 24 24"><path d="M3 3.5V20.5H21"/><path d="m6.5 15 4-4.5 3.5 3 6-7"/><path d="M15.5 6.5H20V11"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="m16 10.6 5.5-3.3v9.4L16 13.4"/></symbol>
+  <symbol id="i-pouce" viewBox="0 0 24 24"><path d="M7 10.5V21"/><path d="M14.6 5.9 13.7 10H19a2 2 0 0 1 1.9 2.6l-2.2 7A2 2 0 0 1 16.8 21H4.5a2 2 0 0 1-2-2v-6.5a2 2 0 0 1 2-2h2.4a2 2 0 0 0 1.8-1.1L11.6 3a2.9 2.9 0 0 1 3 2.9Z"/></symbol>
+  <symbol id="i-espace" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5" rx="1.5"/><rect x="13.5" y="11" width="7.5" height="10" rx="1.5"/><rect x="3" y="15" width="7.5" height="6" rx="1.5"/></symbol>
+  <symbol id="i-prise" viewBox="0 0 24 24"><path d="M12 21.5v-4.5"/><path d="M8.5 7.5V2.5M15.5 7.5V2.5"/><path d="M18.5 7.5v4.5a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V7.5Z"/></symbol>
+  <symbol id="i-coeur" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-envoi" viewBox="0 0 24 24"><path d="M21.5 2.5 14.8 21.5l-3.9-8.4-8.4-3.9Z"/><path d="M21.5 2.5 10.9 13.1"/></symbol>
+  <symbol id="i-signet" viewBox="0 0 24 24"><path d="m18.5 21-6.5-4-6.5 4V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13"/></symbol>
+  <symbol id="i-lecture" viewBox="0 0 24 24"><path d="M7.5 4.8v14.4L19 12Z"/></symbol>
+  <symbol id="i-coche" viewBox="0 0 24 24"><path d="m4.5 12.5 4.8 4.8L19.5 7"/></symbol>
+  <symbol id="i-points" viewBox="0 0 24 24"><path d="M5.5 12h.01M12 12h.01M18.5 12h.01"/></symbol>
+  <symbol id="i-glisse" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-pieces" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></symbol>
+  <symbol id="i-trombone" viewBox="0 0 24 24"><path d="m20.5 11.2-8.4 8.4a5.5 5.5 0 0 1-7.8-7.8l8.4-8.4a3.7 3.7 0 0 1 5.2 5.2l-8.4 8.4a1.8 1.8 0 0 1-2.6-2.6l7.8-7.8"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <!-- Le mobilier du bureau, vu de haut (trait d'encre, aplats de la palette) -->
+  <symbol id="m-bureau" viewBox="0 0 120 56"><rect x="1.2" y="1.2" width="117.6" height="53.6" rx="4" fill="#f1e2c6" stroke-width="2.4"/><path d="M52 14h16l-2 6.5H54Z" fill="#0d1b2a"/><rect x="33" y="6" width="54" height="9" rx="3" fill="#0d1b2a"/><rect x="35" y="28" width="50" height="16" rx="3" fill="#fbf4e6" stroke-width="1.8"/><path d="M39.5 33.5h41M39.5 38.5h41" stroke-width="1.3"/><rect x="90" y="25" width="20" height="23" rx="3.5" fill="#1d354d" stroke="none"/><rect x="95" y="29" width="10" height="15" rx="5" fill="#fbf4e6" stroke-width="1.6"/></symbol>
+  <symbol id="m-chaise" viewBox="0 0 48 48"><path d="M24 24V5M24 24l18.1-5.9M24 24l11.2 15.4M24 24 12.8 39.4M24 24 5.9 18.1" stroke-width="2.2"/><g fill="#0d1b2a" stroke="none"><circle cx="24" cy="5" r="2.2"/><circle cx="42.1" cy="18.1" r="2.2"/><circle cx="35.2" cy="39.4" r="2.2"/><circle cx="12.8" cy="39.4" r="2.2"/><circle cx="5.9" cy="18.1" r="2.2"/></g><rect x="7" y="15" width="5.5" height="16" rx="2.7" fill="#0d1b2a" stroke="none"/><rect x="35.5" y="15" width="5.5" height="16" rx="2.7" fill="#0d1b2a" stroke="none"/><rect x="11.5" y="9" width="25" height="25" rx="9" fill="#4a6684" stroke-width="2"/><path d="M10 36.5c8.5 6.5 19.5 6.5 28 0l-2.4-3.8c-7.2 5.2-16 5.2-23.2 0Z" fill="#1d354d" stroke-width="2"/></symbol>
+</svg>
+
+<header class="nav is-solid" data-nav data-nav-fixe>
+  <div class="nav__in">
+    <a class="nav__logo" href="index.html" aria-label="Rummi, l'accueil"><img src="img/rummi-logo.png" alt="Rummi" width="375" height="132"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__team">
+        <a class="nav__link nav__link--team" href="fonctionnalites.html" aria-haspopup="true" aria-expanded="false" aria-controls="menu-fonctions">Fonctionnalités <svg class="ico ico--s" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        <!-- le panneau des fonctionnalités, copié du menu « Features » de SWIPEBY (la même structure, nos mots ; Matthieu, 15/12) -->
+        <div class="nav__drop" id="menu-fonctions" hidden>
+          <div class="panel">
+            <ul class="panel__grid">
+              <li class="pitem" style="--hf:var(--f-marker);--hc:#ff8f86;--hr:-4deg">
+                <a href="fonctionnalites.html#publications"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-pouce"/></svg><span><strong>Tes publications</strong><span>3 par semaine, programmées pour toi.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-caveat);--hc:#05d8fb;--hr:2deg">
+                <a href="fonctionnalites.html#visuels"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-palette"/></svg><span><strong>Tes visuels</strong><span>Affiches et photos, à tes couleurs.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-rock);--hc:#f6c344;--hr:-2deg">
+                <a href="fonctionnalites.html#messages"><span class="fpt fpt--s">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-bulle"/></svg><span><strong>Tes messages</strong><span>Répondus dans la minute.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-gochi);--hc:#86e3a6;--hr:3deg">
+                <a href="fonctionnalites.html#google"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-epingle"/></svg><span><strong>Ta fiche Google</strong><span>Ta fiche et tes avis, au top.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-grace);--hc:#ff9ec0;--hr:-3deg">
+                <a href="fonctionnalites.html#secretaire"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-envoi"/></svg><span><strong>Ton secrétaire</strong><span>Un appel manqué&nbsp;? Il prend rdv.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-nycd);--hc:#ffb470;--hr:2deg">
+                <a href="fonctionnalites.html#aussi"><span class="fpt fpt--fin">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-porte-voix"/></svg><span><strong>Ta pub, ton bilan, tes vidéos</strong><span>Et tout le reste de ton marketing.</span></span></span></a>
+              </li>
+            </ul>
+            <div class="panel__side">
+              <p class="panel__side-t">Compris dans l'abonnement</p>
+              <ul class="panel__inc">
+                <li><svg class="ico" aria-hidden="true"><use href="#i-pouce"/></svg>Le pilotage WhatsApp</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-espace"/></svg>Ton Espace client</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-prise"/></svg>La mise en service offerte</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-pieces"/></svg><span>Les crédits du mois <small>50, 200 ou 400 selon l'offre</small></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="nav__link" href="metiers.html" aria-current="page">Métiers</a>
+      <a class="nav__link" href="index.html#tarifs">Tarifs</a>
+      <a class="nav__link" href="index.html#questions">Questions</a>
+      <a class="nav__link" href="a-propos.html">À propos</a>
+    </nav>
+    <a class="btn btn--red nav__cta" href="https://app.rummi.fr/inscription">Essayer gratuitement</a>
+    <button class="nav__burger" type="button" aria-expanded="false" aria-controls="menu-mobile"><span class="nav__burger-l"></span><span class="sr">Menu</span></button>
+  </div>
+  <div class="nav__mobile" id="menu-mobile" hidden>
+    <a href="fonctionnalites.html">Fonctionnalités</a><a href="metiers.html">Métiers</a><a href="index.html#tarifs">Tarifs</a><a href="index.html#questions">Questions</a><a href="a-propos.html">À propos</a>
+    <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement</a>
+  </div>
+</header>
+
+<main id="contenu">
+<!-- Métiers : une rangée par métier de service, comme les pages de service de SWIPEBY (texte d'un côté, la preuve de l'autre), avec les
+     vrais visuels du DA et les dessins de la bande de l'accueil (Matthieu, 15/12). Les deux visuels d'esthéticienne viennent de la chaîne actuelle, sur l'institut Le Boudoir (Saint-Gilles-les-Hauts), le 15/12 : son accord est à demander avant une mise en ligne. -->
+<section class="fo-tete" aria-labelledby="me-t">
+  <div class="wrap">
+    <p class="fo-sur">Métiers</p>
+    <h1 class="fo-tete__t" id="me-t">Fait pour les <span class="it">métiers de service.</span></h1>
+    <p class="fo-tete__p">Tu travailles de tes mains et tu vis de ta réputation&nbsp;? Rummi connaît ton métier, tes clients et ce qui les fait venir. Avec Rummi, toute ton acquisition client est pilotée du début à la fin.</p>
+    <nav class="fo-somm" aria-label="Les métiers">
+      <a href="#coiffeurs">Coiffeurs</a><a href="#barbiers">Barbiers</a><a href="#plombiers">Plombiers</a><a href="#garagistes">Garagistes</a><a href="#estheticiennes">Esthéticiennes</a><a href="#electriciens">Électriciens</a>
+    </nav>
+  </div>
+</section>
+
+<section class="me-rang" id="coiffeurs" aria-labelledby="me-c">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#f4b8a8"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M26 39 45 9M38 39 19 9" stroke-width="3.2"/><circle cx="32" cy="29" r="2.4" fill="#c8102e" stroke="none"/><circle cx="22" cy="47" r="7.5" fill="#fbf4e6"/><circle cx="42" cy="47" r="7.5" fill="#fbf4e6"/></svg></span>
+      <h2 class="fo-h2" id="me-c">Coiffeurs</h2>
+      <p>Tes coupes, tes couleurs, tes tresses. On montre ton savoir-faire et on donne les conseils qui font revenir tes clientes.</p>
+      <ul class="fo-pts"><li>Tes réalisations, mises en valeur</li><li>Des conseils de saison&nbsp;: soleil, soin, couleur</li><li>Tes créneaux libres, annoncés</li></ul>
+    </div>
+    <ul class="me-vis" data-monte>
+      <li><img src="img/fil/coupe.webp" alt="Une affiche du DA pour un salon : dites-moi la coupe que vous voulez" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/cheveux-ternes.webp" alt="Une affiche du DA pour un salon : cheveux ternes ?" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/tresses-semaines.webp" alt="Une affiche du DA pour une tresseuse : des tresses qui tiennent plusieurs semaines" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="me-rang me-rang--inverse" id="barbiers" aria-labelledby="me-b">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#a9d6e5"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M23 37c-6-9-3-27 9-29 12 2 15 20 9 29Z" fill="#fbf4e6"/><path d="M29 14v18M35 14v18" stroke-width="1.6"/><path d="M22 37h20l-2 6H24Z" fill="#f1ae33"/><path d="M25 43h14v10a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4Z" fill="#f1ae33"/></svg></span>
+      <h2 class="fo-h2" id="me-b">Barbiers</h2>
+      <p>Les dégradés, les barbes, les idées reçues qu'on démonte. Un ton direct, qui parle à tes clients comme toi tu leur parles.</p>
+      <ul class="fo-pts"><li>Tes coupes du jour</li><li>Les idées reçues, démontées</li><li>Le rendez-vous en un message</li></ul>
+    </div>
+    <ul class="me-vis" data-monte>
+      <li><img src="img/fil/raser.webp" alt="Une affiche du DA pour un barbier : se raser ne rend pas la barbe plus épaisse" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/barbe.webp" alt="Une affiche du DA pour un barbier : barbe en vrac ?" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/ecouter.webp" alt="Une affiche du DA pour un salon : je prends le temps de vous écouter" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="me-rang" id="plombiers" aria-labelledby="me-p">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#bfe0d2"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g transform="rotate(38 32 32)"><rect x="28" y="26" width="8" height="32" rx="4" fill="#fbf4e6"/><path d="M21 8h22v12a11 11 0 0 1-22 0Z" fill="#fbf4e6"/><path d="M28 8v9h8V8" fill="#f2ead9"/><circle cx="32" cy="51" r="1.8" fill="#0d1b2a" stroke="none"/></g></svg></span>
+      <h2 class="fo-h2" id="me-p">Plombiers</h2>
+      <p>La fuite du dimanche, le chauffe-eau solaire, les années d'expérience. On rappelle à tes clients pourquoi c'est toi qu'ils appellent.</p>
+      <ul class="fo-pts"><li>Tes urgences et tes dépannages</li><li>L'entretien à ne pas oublier</li><li>Ton expérience, mise en avant</li></ul>
+    </div>
+    <ul class="me-vis" data-monte>
+      <li><img src="img/fil/evier.webp" alt="Une affiche du DA pour un plombier : évier qui fuit ?" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/chauffe-eau.webp" alt="Une affiche du DA pour un plombier : votre chauffe-eau solaire a besoin d'un entretien" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/plombier-20ans.webp" alt="Une affiche du DA pour un plombier : plombier depuis plus de 20 ans" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="me-rang me-rang--inverse" id="garagistes" aria-labelledby="me-g">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#f6d36b"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M7 43v-6l6-11c1.5-3 4-4 7-4h22c3 0 5 1 7 4l7 11v6Z" fill="#fbf4e6"/><path d="M17 33l3.5-6.5c.6-1 1.4-1.5 2.5-1.5h18c1.1 0 1.9.5 2.5 1.5L47 33Z" stroke-width="1.8"/><circle cx="18" cy="44" r="6" fill="#0d1b2a"/><circle cx="46" cy="44" r="6" fill="#0d1b2a"/><path d="M54 37h3" stroke="#c8102e" stroke-width="3"/></svg></span>
+      <h2 class="fo-h2" id="me-g">Garagistes</h2>
+      <p>Tes offres du mois, les contrôles avant les vacances, les bons gestes. De quoi faire passer tes clients au garage avant la panne.</p>
+      <ul class="fo-pts"><li>Tes offres du mois, avec leur prix</li><li>Les rappels avant les vacances</li><li>Les conseils qui évitent la panne</li></ul>
+    </div>
+    <ul class="me-vis" data-monte>
+      <li><img src="img/srv/garage-vidange.webp" alt="Une affiche du DA pour un garage : la vidange avec filtre à 69 € en novembre" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/srv/garage-freins.webp" alt="Une affiche du DA pour un garage : le contrôle des freins offert" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/srv/garage-pression.webp" alt="Une affiche du DA pour un garage : vérifier la pression le matin, à froid" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="me-rang" id="estheticiennes" aria-labelledby="me-e">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#bfe0d2"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="27" y="6" width="10" height="17" rx="2.5" fill="#0d1b2a"/><path d="M21 25h22a5 5 0 0 1 5 5v19a7 7 0 0 1-7 7H23a7 7 0 0 1-7-7V30a5 5 0 0 1 5-5Z" fill="#c8102e"/><path d="M22 33v12" stroke="#fbf4e6" stroke-width="2.6"/></svg></span>
+      <h2 class="fo-h2" id="me-e">Esthéticiennes</h2>
+      <p>Tes soins, tes ongles, tes rituels. Des visuels doux et soignés, à l'image de ton institut, et tes disponibilités au bon moment.</p>
+      <ul class="fo-pts"><li>Tes soins et tes réalisations</li><li>Les rendez-vous des fêtes, annoncés tôt</li><li>Tes avis Google, mis en avant</li></ul>
+    </div>
+    <ul class="me-vis me-vis--2" data-monte>
+      <li><img src="img/fil/esthe-1.webp" alt="Une affiche du DA pour un institut de beauté : après l'épilation, évitez le soleil deux jours" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/esthe-2.webp" alt="L'espace hammam d'un institut de beauté, sa fontaine en mosaïque et ses plantes" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="me-rang me-rang--inverse" id="electriciens" aria-labelledby="me-el">
+  <div class="wrap me-rang__in">
+    <div class="me-rang__txt" data-monte>
+      <span class="me-pastille" style="--c:#f4b8a8"><svg class="pour__d" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 7a16 16 0 0 0-9.5 28.9c2 1.6 3.5 4 3.5 7.1h12c0-3.1 1.5-5.5 3.5-7.1A16 16 0 0 0 32 7Z" fill="#ffd25e"/><path d="M34 15l-6 10h8l-6 10" stroke-width="2"/><path d="M26 48h12M27.5 54h9"/></svg></span>
+      <h2 class="fo-h2" id="me-el">Électriciens</h2>
+      <p>Les pannes, les extensions, les gestes qui sauvent. On fait de ta prudence un argument, et de ton numéro le premier qu'on appelle.</p>
+      <ul class="fo-pts"><li>Tes dépannages et tes chantiers</li><li>Les gestes de sécurité</li><li>Ton numéro, toujours visible</li></ul>
+    </div>
+    <ul class="me-vis" data-monte>
+      <li><img src="img/fil/courant.webp" alt="Une affiche du DA pour un électricien : quelqu'un prend le jus ? Coupez avant de le toucher" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/panne.webp" alt="Une affiche du DA pour un électricien : une panne ? On intervient vite" loading="lazy" width="600" height="750"></li>
+      <li><img src="img/fil/piece.webp" alt="Une affiche du DA pour un électricien : une pièce en plus ? On câble votre extension" loading="lazy" width="600" height="750"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fo-fin" aria-labelledby="me-f">
+  <div class="wrap">
+    <h2 class="fo-h2 fo-h2--centre" id="me-f">Ton métier n'est pas dans la liste&nbsp;?</h2>
+    <p class="fo-fin__p">Si tu travailles de tes mains et que tu vis de ta réputation, Rummi est fait pour toi.</p>
+    <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap pied__in">
+    <div class="pied__brand">
+      <img src="img/rummi-logo.png" alt="Rummi" width="375" height="132">
+      <p>L'équipe marketing du commerce péi.</p>
+    </div>
+    <nav class="pied__nav" aria-label="Pied de page">
+      <a href="fonctionnalites.html">Fonctionnalités</a><a href="metiers.html">Métiers</a><a href="index.html#tarifs">Tarifs</a><a href="index.html#questions">Questions</a><a href="a-propos.html">À propos</a>
+    </nav>
+    <p class="pied__mini">TVA non applicable · © 2026 Rummi · <a href="https://rummi.fr/mentions-legales.html">Mentions légales</a> · <a href="https://rummi.fr/politique-confidentialite.html">Confidentialité</a> · Les visuels de cette page sont des exemples réalisés par le DA de Rummi.</p>
+  </div>
+</footer>
+
+<script src="pages.js" defer></script>
+</body>
+</html>

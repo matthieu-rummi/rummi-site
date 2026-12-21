@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rummi · Fonctionnalités</title>
+<meta name="description" content="Tout ce que fait l'équipe marketing de Rummi pour ton commerce : publications, visuels, messages, fiche Google, secrétaire, pubs.">
+<meta property="og:title" content="Rummi · Fonctionnalités">
+<meta property="og:description" content="Relax, ton équipe marketing est en pilote automatique. 3 publications par semaine, dès 49 € par mois.">
+<meta property="og:image" content="https://rummi.fr/film/film3-fin.jpg">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="img/rummi-logo.png">
+<!-- impeccable-disable overused-font: Instrument Sans est la police de l'Espace client de Rummi, imposée par le brief (note du site, §5). -->
+<!-- impeccable-disable repeated-container-text: « Fait pour toi » au-dessus de chaque poste est la copie demandée du menu de SWIPEBY (note du site, §8). -->
+<!-- impeccable-disable italic-serif-display: un mot en Instrument Serif italique dans chaque titre est demandé par le brief (la touche de Blaze, note du site §2 et §5). -->
+<!-- impeccable-disable oversized-h1: l'ouverture est une affiche sur le film, comme chez Blaze ; le titre de Matthieu est donné mot pour mot. -->
+<!-- impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. -->
+<!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
+<!-- Passe 2 du site commercial (14/12/2026). Page autonome : ses polices, ses images et son film sont dans ce dossier.
+     Seuls appels extérieurs : trois écritures manuscrites chez Google Fonts (sous-ensemble de caractères) et GSAP chez cdnjs. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Covered+By+Your+Grace&family=Rock+Salt&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%C3%A0%C3%A2%C3%A7%C3%A9%C3%A8%C3%AA%C3%AE%C3%B4%C3%B90123456789%20%2C.%27%3A%C2%B7%E2%80%99%21%3F-">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@1&family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
+<script>document.documentElement.classList.add('js'); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+</head>
+<body class="page page--clair">
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 2.5C6.8 2.5 2.5 6.6 2.5 11.8c0 5.1 4.2 9.7 9.3 9.7 1 0 1.6-.7 1.6-1.6 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7h2c3.1 0 5.4-2.4 5.4-5.4 0-4.4-4.3-7.9-9.5-7.9Z"/><path d="M7.4 11.2h.01M9.6 7.2h.01M14.2 6.6h.01M17.4 9.8h.01"/></symbol>
+  <symbol id="i-bulle" viewBox="0 0 24 24"><path d="M7.9 20.2A9 9 0 1 0 3.8 16.1L2.5 21.5Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+  <symbol id="i-porte-voix" viewBox="0 0 24 24"><path d="m3 10.5 15-5v13l-15-5Z"/><path d="M18 9.2a3 3 0 0 1 0 5.6"/><path d="M7.5 15.2 8.6 20h3.2l-1.1-4"/></symbol>
+  <symbol id="i-epingle" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-courbe" viewBox="0 0 24 24"><path d="M3 3.5V20.5H21"/><path d="m6.5 15 4-4.5 3.5 3 6-7"/><path d="M15.5 6.5H20V11"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/><path d="m16 10.6 5.5-3.3v9.4L16 13.4"/></symbol>
+  <symbol id="i-pouce" viewBox="0 0 24 24"><path d="M7 10.5V21"/><path d="M14.6 5.9 13.7 10H19a2 2 0 0 1 1.9 2.6l-2.2 7A2 2 0 0 1 16.8 21H4.5a2 2 0 0 1-2-2v-6.5a2 2 0 0 1 2-2h2.4a2 2 0 0 0 1.8-1.1L11.6 3a2.9 2.9 0 0 1 3 2.9Z"/></symbol>
+  <symbol id="i-espace" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5" rx="1.5"/><rect x="13.5" y="11" width="7.5" height="10" rx="1.5"/><rect x="3" y="15" width="7.5" height="6" rx="1.5"/></symbol>
+  <symbol id="i-prise" viewBox="0 0 24 24"><path d="M12 21.5v-4.5"/><path d="M8.5 7.5V2.5M15.5 7.5V2.5"/><path d="M18.5 7.5v4.5a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5V7.5Z"/></symbol>
+  <symbol id="i-coeur" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-envoi" viewBox="0 0 24 24"><path d="M21.5 2.5 14.8 21.5l-3.9-8.4-8.4-3.9Z"/><path d="M21.5 2.5 10.9 13.1"/></symbol>
+  <symbol id="i-signet" viewBox="0 0 24 24"><path d="m18.5 21-6.5-4-6.5 4V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13"/></symbol>
+  <symbol id="i-lecture" viewBox="0 0 24 24"><path d="M7.5 4.8v14.4L19 12Z"/></symbol>
+  <symbol id="i-coche" viewBox="0 0 24 24"><path d="m4.5 12.5 4.8 4.8L19.5 7"/></symbol>
+  <symbol id="i-points" viewBox="0 0 24 24"><path d="M5.5 12h.01M12 12h.01M18.5 12h.01"/></symbol>
+  <symbol id="i-glisse" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-pieces" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></symbol>
+  <symbol id="i-trombone" viewBox="0 0 24 24"><path d="m20.5 11.2-8.4 8.4a5.5 5.5 0 0 1-7.8-7.8l8.4-8.4a3.7 3.7 0 0 1 5.2 5.2l-8.4 8.4a1.8 1.8 0 0 1-2.6-2.6l7.8-7.8"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <!-- Le mobilier du bureau, vu de haut (trait d'encre, aplats de la palette) -->
+  <symbol id="m-bureau" viewBox="0 0 120 56"><rect x="1.2" y="1.2" width="117.6" height="53.6" rx="4" fill="#f1e2c6" stroke-width="2.4"/><path d="M52 14h16l-2 6.5H54Z" fill="#0d1b2a"/><rect x="33" y="6" width="54" height="9" rx="3" fill="#0d1b2a"/><rect x="35" y="28" width="50" height="16" rx="3" fill="#fbf4e6" stroke-width="1.8"/><path d="M39.5 33.5h41M39.5 38.5h41" stroke-width="1.3"/><rect x="90" y="25" width="20" height="23" rx="3.5" fill="#1d354d" stroke="none"/><rect x="95" y="29" width="10" height="15" rx="5" fill="#fbf4e6" stroke-width="1.6"/></symbol>
+  <symbol id="m-chaise" viewBox="0 0 48 48"><path d="M24 24V5M24 24l18.1-5.9M24 24l11.2 15.4M24 24 12.8 39.4M24 24 5.9 18.1" stroke-width="2.2"/><g fill="#0d1b2a" stroke="none"><circle cx="24" cy="5" r="2.2"/><circle cx="42.1" cy="18.1" r="2.2"/><circle cx="35.2" cy="39.4" r="2.2"/><circle cx="12.8" cy="39.4" r="2.2"/><circle cx="5.9" cy="18.1" r="2.2"/></g><rect x="7" y="15" width="5.5" height="16" rx="2.7" fill="#0d1b2a" stroke="none"/><rect x="35.5" y="15" width="5.5" height="16" rx="2.7" fill="#0d1b2a" stroke="none"/><rect x="11.5" y="9" width="25" height="25" rx="9" fill="#4a6684" stroke-width="2"/><path d="M10 36.5c8.5 6.5 19.5 6.5 28 0l-2.4-3.8c-7.2 5.2-16 5.2-23.2 0Z" fill="#1d354d" stroke-width="2"/></symbol>
+</svg>
+
+<header class="nav is-solid" data-nav data-nav-fixe>
+  <div class="nav__in">
+    <a class="nav__logo" href="index.html" aria-label="Rummi, l'accueil"><img src="img/rummi-logo.png" alt="Rummi" width="375" height="132"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__team">
+        <a class="nav__link nav__link--team" href="fonctionnalites.html" aria-haspopup="true" aria-expanded="false" aria-controls="menu-fonctions">Fonctionnalités <svg class="ico ico--s" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        <!-- le panneau des fonctionnalités, copié du menu « Features » de SWIPEBY (la même structure, nos mots ; Matthieu, 15/12) -->
+        <div class="nav__drop" id="menu-fonctions" hidden>
+          <div class="panel">
+            <ul class="panel__grid">
+              <li class="pitem" style="--hf:var(--f-marker);--hc:#ff8f86;--hr:-4deg">
+                <a href="fonctionnalites.html#publications"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-pouce"/></svg><span><strong>Tes publications</strong><span>3 par semaine, programmées pour toi.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-caveat);--hc:#05d8fb;--hr:2deg">
+                <a href="fonctionnalites.html#visuels"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-palette"/></svg><span><strong>Tes visuels</strong><span>Affiches et photos, à tes couleurs.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-rock);--hc:#f6c344;--hr:-2deg">
+                <a href="fonctionnalites.html#messages"><span class="fpt fpt--s">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-bulle"/></svg><span><strong>Tes messages</strong><span>Répondus dans la minute.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-gochi);--hc:#86e3a6;--hr:3deg">
+                <a href="fonctionnalites.html#google"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-epingle"/></svg><span><strong>Ta fiche Google</strong><span>Ta fiche et tes avis, au top.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-grace);--hc:#ff9ec0;--hr:-3deg">
+                <a href="fonctionnalites.html#secretaire"><span class="fpt">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-envoi"/></svg><span><strong>Ton secrétaire</strong><span>Un appel manqué&nbsp;? Il prend rdv.</span></span></span></a>
+              </li>
+              <li class="pitem" style="--hf:var(--f-nycd);--hc:#ffb470;--hr:2deg">
+                <a href="fonctionnalites.html#aussi"><span class="fpt fpt--fin">Fait pour toi</span>
+                <span class="pitem__row"><svg class="ico" aria-hidden="true"><use href="#i-porte-voix"/></svg><span><strong>Ta pub, ton bilan, tes vidéos</strong><span>Et tout le reste de ton marketing.</span></span></span></a>
+              </li>
+            </ul>
+            <div class="panel__side">
+              <p class="panel__side-t">Compris dans l'abonnement</p>
+              <ul class="panel__inc">
+                <li><svg class="ico" aria-hidden="true"><use href="#i-pouce"/></svg>Le pilotage WhatsApp</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-espace"/></svg>Ton Espace client</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-prise"/></svg>La mise en service offerte</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-pieces"/></svg><span>Les crédits du mois <small>50, 200 ou 400 selon l'offre</small></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="nav__link" href="metiers.html">Métiers</a>
+      <a class="nav__link" href="index.html#tarifs">Tarifs</a>
+      <a class="nav__link" href="index.html#questions">Questions</a>
+      <a class="nav__link" href="a-propos.html">À propos</a>
+    </nav>
+    <a class="btn btn--red nav__cta" href="https://app.rummi.fr/inscription">Essayer gratuitement</a>
+    <button class="nav__burger" type="button" aria-expanded="false" aria-controls="menu-mobile"><span class="nav__burger-l"></span><span class="sr">Menu</span></button>
+  </div>
+  <div class="nav__mobile" id="menu-mobile" hidden>
+    <a href="fonctionnalites.html">Fonctionnalités</a><a href="metiers.html">Métiers</a><a href="index.html#tarifs">Tarifs</a><a href="index.html#questions">Questions</a><a href="a-propos.html">À propos</a>
+    <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement</a>
+  </div>
+</header>
+
+<main id="contenu">
+<!-- Fonctionnalités : les pages de service de SWIPEBY (héros en deux colonnes, puis une rangée par service, l'écran à côté), réunies en
+     une page et dites par Rummi (Matthieu, 15/12). Les écrans sont ceux de l'accueil, recopiés par faire_pages.py. -->
+<section class="fo-tete" aria-labelledby="fo-t">
+  <div class="wrap">
+    <p class="fo-sur">Fonctionnalités</p>
+    <h1 class="fo-tete__t" id="fo-t">Tout ce que fait <span class="it">ton équipe.</span></h1>
+    <p class="fo-tete__p">Une équipe marketing complète, menée par l'IA et pilotée depuis WhatsApp. Voici ce qu'elle fait pour ton commerce, chaque semaine, pendant que tu travailles.</p>
+    <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+    <nav class="fo-somm" aria-label="Les fonctionnalités">
+      <a href="#publications">Publications</a><a href="#visuels">Visuels</a><a href="#textes">Textes</a><a href="#messages">Messages</a><a href="#google">Fiche Google</a><a href="#secretaire">Secrétaire</a><a href="#aussi">Et aussi</a>
+    </nav>
+  </div>
+</section>
+
+<section class="fo-rang" id="publications" aria-labelledby="fo-pub">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-pub">Tes publications, <span class="it">programmées.</span></h2>
+      <p>Trois publications par semaine sur Instagram, Facebook et ta fiche Google. Le calendrier se remplit tout seul&nbsp;; toi, tu valides d'un mot.</p>
+      <ul class="fo-pts"><li>Un calendrier rempli d'avance</li><li>Les bons jours, aux bonnes heures</li><li>Tu valides depuis WhatsApp</li></ul>
+    </div>
+    <div class="fo-vis" style="--fond:#f6d36b" data-monte><div class="ui ui--cal" aria-hidden="true">
+          <p class="ui__t">Cette semaine</p>
+          <div class="cal">
+            <div class="cal__j"><p class="cal__d">Lun <b>15</b></p>
+              <div class="slot"><p class="slot__h">18:30 <img src="img/icones/instagram.svg" alt="" width="14" height="14"><img src="img/icones/facebook.svg" alt="" width="14" height="14"></p><img class="slot__img" src="img/srv/garage-vidange.webp" width="400" height="500" alt="" loading="lazy"></div>
+              <div class="slot slot--vide">20:00</div></div>
+            <div class="cal__j"><p class="cal__d">Mer <b>17</b></p>
+              <div class="slot slot--vide">9:00</div>
+              <div class="slot"><p class="slot__h">12:00 <img src="img/icones/instagram.svg" alt="" width="14" height="14"><img src="img/icones/google-icon.svg" alt="" width="14" height="14"></p><img class="slot__img" src="img/srv/garage-pression.webp" width="400" height="500" alt="" loading="lazy"></div></div>
+            <div class="cal__j"><p class="cal__d">Ven <b>19</b></p>
+              <div class="slot"><p class="slot__h">17:00 <img src="img/icones/facebook.svg" alt="" width="14" height="14"><img src="img/icones/google-icon.svg" alt="" width="14" height="14"></p><img class="slot__img" src="img/srv/garage-freins.webp" width="400" height="500" alt="" loading="lazy"></div>
+              <div class="slot slot--vide">19:30</div></div>
+          </div>
+        </div></div>
+  </div>
+</section>
+
+<section class="fo-rang fo-rang--inverse" id="visuels" aria-labelledby="fo-vis">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-vis">Des visuels <span class="it">à tes couleurs.</span></h2>
+      <p>Ton directeur artistique crée des affiches, retouche tes photos et met ton commerce en scène. Chaque visuel porte ton nom, tes couleurs et ton style.</p>
+      <ul class="fo-pts"><li>Affiches, photos retouchées, scènes</li><li>Ton logo et ta palette, partout</li><li>Tes vraies photos d'abord</li></ul>
+    </div>
+    <div class="fo-vis fo-vis--eventail" style="--fond:#f4b8a8" data-monte>
+      <img src="img/fil/coupe.webp" alt="Une affiche du DA pour un salon de coiffure" width="600" height="750" style="--r:-9deg;--x:-62%">
+      <img src="img/srv/garage-vidange.webp" alt="Une affiche du DA pour un garage" width="600" height="750" style="--r:0deg;--x:0%">
+      <img src="img/fil/evier.webp" alt="Une affiche du DA pour un plombier" width="600" height="750" style="--r:9deg;--x:62%">
+    </div>
+  </div>
+</section>
+
+<section class="fo-rang" id="textes" aria-labelledby="fo-txt">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-txt">Des textes qui <span class="it">donnent envie.</span></h2>
+      <p>Ton rédacteur écrit les légendes, les offres et les réponses dans ta façon de parler. Des phrases courtes, un appel clair, jamais de blabla.</p>
+      <ul class="fo-pts"><li>Légendes et hashtags du coin</li><li>Ta façon de parler, pas celle d'une agence</li><li>Un appel à passer, appeler ou réserver</li></ul>
+    </div>
+    <div class="fo-vis" style="--fond:#bfe0d2" data-monte>
+      <figure class="fo-legende" aria-hidden="true">
+        <img src="img/srv/garage-freins.webp" alt="" width="600" height="750">
+        <figcaption><b>Ton garage</b> Avant de partir en vacances, on contrôle tes freins. C'est offert&nbsp;: passe nous voir cette semaine, sans rendez-vous. 🚗<span>#SaintAndré #LaRéunion #vacances</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="fo-rang fo-rang--inverse" id="messages" aria-labelledby="fo-msg">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-msg">Tes messages et commentaires, <span class="it">répondus.</span></h2>
+      <p>Ne passe plus à côté d'une demande&nbsp;: tes messages et commentaires reçoivent une réponse dans la minute, avec ton ton et tes informations.</p>
+      <ul class="fo-pts"><li>Instagram, Facebook et Google</li><li>Une réponse dans la minute</li><li>Ce qui compte remonte sur ton WhatsApp</li></ul>
+    </div>
+    <div class="fo-vis" style="--fond:#a9d6e5" data-monte><div class="ui ui--dm" aria-hidden="true">
+          <p class="filtres"><b>Tous 4</b><span><img src="img/icones/instagram.svg" alt="" width="14" height="14">Instagram 3</span><span><img src="img/icones/facebook.svg" alt="" width="14" height="14">Facebook 1</span></p>
+          <p class="qui"><span class="av"><img src="img/srv/kevin.webp" alt="" width="96" height="96"><img class="av__res" src="img/icones/instagram.svg" alt="" width="14" height="14"></span><b>@kevin.974</b><time>il y a 2 min</time></p>
+          <p class="bulle">Vous êtes ouvert samedi&nbsp;? Je voudrais une taille de barbe.</p>
+          <p class="comme">Répondu en tant que <span class="av av--salon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span><b>Ton salon</b></p>
+          <div class="rep"><span class="dm__tape"><i></i><i></i><i></i></span><span class="dm__txt">Oui, samedi de 8&nbsp;h à 17&nbsp;h. La taille de barbe est à 15&nbsp;€. Laissez-moi votre numéro, on vous rappelle pour caler l’heure&nbsp;🙂</span></div>
+        </div></div>
+  </div>
+</section>
+
+<section class="fo-rang" id="google" aria-labelledby="fo-g">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-g">Ta fiche Google, <span class="it">au top.</span></h2>
+      <p>Ton expert Google tient ta fiche à jour, publie dessus chaque semaine et répond à tes avis. Ceux qui cherchent ton métier près de chez eux te trouvent.</p>
+      <ul class="fo-pts"><li>Horaires, photos et infos à jour</li><li>Des publications sur ta fiche</li><li>Une réponse à chaque avis</li></ul>
+    </div>
+    <div class="fo-vis" style="--fond:#f2e2c4" data-monte><div class="ui ui--g" aria-hidden="true">
+          <p class="gsearch"><img src="img/icones/google-icon.svg" alt="" width="18" height="18">barbier saint-andré<svg class="gsearch__l" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></p>
+          <p class="gf__nom">Ton salon</p>
+          <p class="gf__note">4,8 <span class="g-etoiles">★★★★★</span> <span class="gris">(126)</span></p>
+          <p class="gris gf__type">Barbier · <span class="vert">Ouvert</span> · Ferme à 18:00</p>
+          <div class="gf__photos"><img src="img/srv/photo-1.webp" width="240" height="180" alt="" loading="lazy"><img src="img/srv/photo-2.webp" width="240" height="180" alt="" loading="lazy"><img src="img/srv/photo-3.webp" width="240" height="180" alt="" loading="lazy"></div>
+          <div class="gf__avis">
+            <p class="qui"><span class="av"><img src="img/srv/kevin.webp" alt="" width="96" height="96"></span><b>Kevin</b> <span class="g-etoiles">★★★★★</span><time>il y a 2 jours</time></p>
+            <p>Barbe nickel, accueil au top.</p>
+            <p class="gf__rep"><b>Réponse du propriétaire</b> · Merci Kevin&nbsp;! À très vite au salon.</p>
+          </div>
+        </div></div>
+  </div>
+</section>
+
+<section class="fo-rang fo-rang--inverse" id="secretaire" aria-labelledby="fo-s">
+  <div class="wrap fo-rang__in">
+    <div class="fo-rang__txt" data-monte>
+      <h2 class="fo-h2" id="fo-s">Un appel manqué&nbsp;? <span class="it">Ton secrétaire</span> prend rdv.</h2>
+      <p>Tu ne perds plus jamais un client parce que tu as les mains prises.</p>
+      <ul class="fo-pts"><li>Après un appel manqué, ton client reçoit un message dans la minute</li><li>Ton secrétaire répond à ses questions et prend rdv pour toi</li><li>On prévient tes clients la veille</li></ul>
+    </div>
+    <div class="fo-vis fo-vis--appel" style="--fond:#f6d36b" data-monte><div class="srv__appel" aria-hidden="true">
+          <svg class="appel__dessin" viewBox="0 0 150 150" focusable="false">
+            <g class="appel__ondes"><path d="M30 52q-7 13 0 26"/><path d="M20 44q-11 21 0 42"/><path d="M120 52q7 13 0 26"/><path d="M130 44q11 21 0 42"/></g>
+            <g class="appel__tel">
+              <g transform="rotate(-8 75 75)">
+                <rect x="43" y="16" width="64" height="118" rx="13" fill="#fbf4e6" stroke-width="2.6"/>
+                <rect x="50" y="28" width="50" height="88" rx="5" fill="#fff" stroke-width="1.8"/>
+                <path d="M68 22h14M68 126h14" stroke-width="2.4"/>
+                <circle cx="75" cy="52" r="12" fill="#c8102e" stroke="none"/>
+                <path transform="translate(67.4 44.4) scale(.64)" fill="#fff" stroke="none" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1Z"/>
+                <path d="M60 78h30" stroke-width="3" stroke="#c8102e"/>
+                <path d="M63 87h24M66 95h18" stroke-width="1.8"/>
+              </g>
+              <g class="appel__badge"><circle cx="107" cy="20" r="11" fill="#c8102e" stroke="#fbf4e6" stroke-width="2.6"/><text x="107" y="25.5" text-anchor="middle">1</text></g>
+            </g>
+          </svg>
+          <p class="appel__note"><svg class="appel__fleche" viewBox="0 0 60 34"><path d="M57 28C42 31 22 26 8 10"/><path d="M5 19 8 10l9 1"/></svg>Raté&nbsp;!</p>
+        </div></div>
+  </div>
+</section>
+
+<section class="fo-aussi" id="aussi" aria-labelledby="fo-a">
+  <div class="wrap">
+    <h2 class="fo-h2 fo-h2--centre" id="fo-a">Et aussi</h2>
+    <ul class="fo-cartes">
+      <li data-monte><svg class="ico" aria-hidden="true"><use href="#i-porte-voix"/></svg><h3>Ta pub autour de chez toi</h3><p>Ta meilleure publication, montrée aux gens qui vivent et passent autour de ton commerce.</p></li>
+      <li data-monte><svg class="ico" aria-hidden="true"><use href="#i-courbe"/></svg><h3>Ton bilan du mois</h3><p>Ce qui a marché, ce qui a moins marché, et la suite&nbsp;: ton analyste te l'envoie sur WhatsApp.</p></li>
+      <li data-monte><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg><h3>Tes vidéos</h3><p>Quand ça vaut le coup, une vidéo montée pour toi&nbsp;: 100 crédits la vidéo.</p></li>
+    </ul>
+    <div class="fo-compris" data-monte>
+      <p class="fo-compris__t">Compris dans l'abonnement</p>
+      <ul><li>Le pilotage WhatsApp</li><li>Ton Espace client</li><li>La mise en service offerte</li><li>Les crédits du mois&nbsp;: 50, 200 ou 400 selon l'offre</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="fo-fin" aria-labelledby="fo-f">
+  <div class="wrap">
+    <h2 class="fo-h2 fo-h2--centre" id="fo-f">Ton équipe t'attend.</h2>
+    <p class="fo-fin__p">Ton analyse et tes 3 premières publications, à télécharger. Sans carte bancaire.</p>
+    <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap pied__in">
+    <div class="pied__brand">
+      <img src="img/rummi-logo.png" alt="Rummi" width="375" height="132">
+      <p>L'équipe marketing du commerce péi.</p>
+    </div>
+    <nav class="pied__nav" aria-label="Pied de page">
+      <a href="fonctionnalites.html">Fonctionnalités</a><a href="metiers.html">Métiers</a><a href="index.html#tarifs">Tarifs</a><a href="index.html#questions">Questions</a><a href="a-propos.html">À propos</a>
+    </nav>
+    <p class="pied__mini">TVA non applicable · © 2026 Rummi · <a href="https://rummi.fr/mentions-legales.html">Mentions légales</a> · <a href="https://rummi.fr/politique-confidentialite.html">Confidentialité</a> · Les visuels de cette page sont des exemples réalisés par le DA de Rummi.</p>
+  </div>
+</footer>
+
+<script src="pages.js" defer></script>
+</body>
+</html>
