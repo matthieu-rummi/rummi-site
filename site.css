@@ -156,7 +156,7 @@ button { font: inherit; color: inherit; }
 .bar--t { top: 0; } .bar--b { bottom: 0; }
 .motion:not(.no-gsap) .hero__lead { opacity: 0; transform: translateY(24px); }
 /* le film se montre une fois lancé, sur son affiche (sa première image) : pas de saut ni d'écran noir au départ */
-.motion .hero__video { opacity: 0; }
+.motion .hero__video { opacity: 0; transition: opacity .5s ease; }
 .film-joue .hero__video { opacity: 1; }
 .hero__video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
 /* le titre attend que le film parte (et sa police) pour tomber au rythme des plans */
@@ -754,12 +754,6 @@ html:has(.boite[open]) { overflow: hidden; }
 /* le tampon : un interligne plus aéré pour sa phrase en capitales (alerte tight-leading) */
 .wa__promesse { line-height: 1.3; }
 
-/* « Revoir l'ouverture », à la fin du film (Matthieu, 14/12) */
-.hero__rejouer { position: absolute; right: var(--gut); bottom: 26px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px 0 16px;
-  border: 0; border-radius: 999px; cursor: pointer; background: rgb(13 27 42 / .6); color: var(--creme); font-weight: 600; font-size: 15px;
-  box-shadow: inset 0 0 0 1.5px rgb(251 244 230 / .5); transition: background-color .2s, transform .25s var(--ease); }
-.hero__rejouer:hover { background: rgb(13 27 42 / .85); transform: translateY(-2px); }
-.hero__rejouer[hidden] { display: none; }
 
 /* le titre en trois temps (Matthieu, 14/12) : « Relax, » (0,2 s) … « ton équipe marketing » (1 s) … « est en pilote automatique. » (1,9 s),
    chaque groupe monte en bloc (60 ms entre ses mots) ; le surlignage cyan part avec « pilote » ; les boutons suivent à 2,8 s.

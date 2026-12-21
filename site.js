@@ -43,18 +43,10 @@
     pause.setAttribute('aria-label', paused ? 'Mettre le film en pause' : 'Relancer le film');
   });
 
-  // à la fin du film, il reste sur son dernier plan ; le bouton propose de le revoir
-  // « Tout revoir » : recharge la page depuis le haut, pour rejouer le film et toutes les animations (Matthieu, 14/12)
-  const rejouer = $('.hero__rejouer');
+  // à la fin du film, il reste sur son dernier plan ; le bouton de lecture le relance (« Tout revoir » retiré, Matthieu, 21/12)
   video.addEventListener('ended', () => {
     pause.setAttribute('aria-pressed', 'true');
     pause.setAttribute('aria-label', 'Revoir le film');
-    if (!reduce) { rejouer.hidden = false; pause.classList.add('is-off'); }
-  });
-  rejouer.addEventListener('click', () => {
-    try { history.scrollRestoration = 'manual'; } catch (e) {}
-    scrollTo({ top: 0, behavior: 'instant' });
-    location.reload();
   });
 
   /* ---------------------------------------------------------- le parcours du secrétaire (Matthieu, 15/12)

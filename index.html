@@ -28,7 +28,8 @@
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
   /* filet de sécurité : si GSAP ne charge pas, tout reste visible et à sa place */
   setTimeout(function(){ if (!window.gsap) document.documentElement.classList.add('no-gsap'); }, 2500);
-  /* l'ouverture part d'un bloc : le titre attend que le film joue vraiment et que sa police soit là (3 s au plus) ;
+  /* l'ouverture part d'un bloc : le titre attend que le film joue vraiment et que sa police soit là (1,2 s au plus, pour ne jamais
+     laisser l'affiche seule sur une connexion lente ; Matthieu, 21/12 : « l'ouverture n'est pas très fluide ») ;
      le film ne se montre qu'une fois lancé, sur son affiche, qui est sa première image */
   (function () {
     var h = document.documentElement, film = false, police = false;
@@ -38,7 +39,7 @@
     }, true);
     if (document.fonts && document.fonts.load) document.fonts.load('1em Anton').then(function () { police = true; part(); }, function () { police = true; part(); });
     else police = true;
-    setTimeout(function () { h.classList.add('film-parti'); }, 3000);
+    setTimeout(function () { h.classList.add('film-parti'); }, 1200);
   })();
 </script>
 </head>
@@ -168,7 +169,6 @@
     </div>
     <p class="hero__note">Sans carte bancaire.</p>
   </div>
-  <button class="hero__rejouer" type="button" hidden><svg class="ico" aria-hidden="true"><use href="#i-lecture"/></svg>Tout revoir</button>
   <button class="hero__pause" type="button" aria-pressed="false" aria-label="Mettre le film en pause">
     <svg class="ico ico--pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="ico ico--play" aria-hidden="true"><use href="#i-lecture"/></svg>
   </button>
