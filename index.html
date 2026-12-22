@@ -157,13 +157,18 @@
   <div class="hero__film">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="film/film3-fin.jpg">
-      <source media="(max-width: 639px)" srcset="film/film3-debut-tel.jpg">
-      <img class="hero__poster" src="film/film3-debut.jpg" width="1280" height="720" fetchpriority="high"
+      <source media="(max-width: 639px)" srcset="film/film3-debut-tel.webp">
+      <img class="hero__poster" src="film/film3-debut.webp" width="1920" height="1080" fetchpriority="high"
            alt="Un commerçant en bob, renversé sur sa chaise de camping au milieu d'une rivière de La Réunion, son ordinateur ouvert devant lui.">
     </picture>
-    <!-- sur téléphone, le même film recadré en hauteur (ce que l'écran en montre), 1,4 Mo au lieu de 3,2 -->
+    <!-- refait en 1080p depuis l'original (22/12) : l'AV1 pour Chrome, Edge et Firefox, le HEVC pour Safari et l'iPhone, l'ancien 720p sinon ;
+         sur téléphone, le même film recadré en hauteur (ce que l'écran en montre) -->
     <video class="hero__video" autoplay muted playsinline preload="auto" aria-hidden="true" tabindex="-1">
+      <source src="film/film3-tel-av1.mp4" type='video/mp4; codecs="av01.0.05M.08"' media="(max-width: 639px) and (prefers-reduced-motion: no-preference)">
+      <source src="film/film3-tel-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L120.90"' media="(max-width: 639px) and (prefers-reduced-motion: no-preference)">
       <source src="film/film3-tel.mp4" type="video/mp4" media="(max-width: 639px) and (prefers-reduced-motion: no-preference)">
+      <source src="film/film3-hd-av1.mp4" type='video/mp4; codecs="av01.0.08M.08"' media="(prefers-reduced-motion: no-preference)">
+      <source src="film/film3-hd-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L120.90"' media="(prefers-reduced-motion: no-preference)">
       <source src="film/film3-web.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)">
     </video>
     <div class="hero__shade"></div>
