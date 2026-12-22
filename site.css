@@ -180,6 +180,8 @@ button { font: inherit; color: inherit; }
 .motion .hero__video { opacity: 0; transition: opacity .5s ease; }
 .film-joue .hero__video { opacity: 1; }
 .hero__video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
+/* le film d'abord : les six photos des métiers (390 Ko) attendent `suite`, posé par le script de tête */
+.motion:not(.suite) .pdt__photo, .motion:not(.suite) .pdt__tel::before { display: none; }
 /* le titre attend que le film parte (et sa police) pour tomber au rythme des plans */
 .motion:not(.film-parti) .hero__t .w, .motion:not(.film-parti) .hero__t .souligne, .motion:not(.film-parti) .hero__acts { animation-play-state: paused; }
 .hero__pause { transition: opacity .4s ease, background-color .2s; }
@@ -245,7 +247,8 @@ button { font: inherit; color: inherit; }
   .pdt { padding: 64px 0 56px; }
   .pdt__head { margin-bottom: 22px; }
   .pdt__cas { position: relative; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
-  .pdt__photo { height: auto; aspect-ratio: 4 / 5; object-position: center 30%; }
+  .pdt__cadre { aspect-ratio: 4 / 5; }   /* sur le cadre : la place est gardée tant que la photo n'est pas là */
+  .pdt__photo { object-position: center 30%; }
   .pdt__metier { top: 12px; bottom: auto; left: 12px; padding: 4px 14px 4px 4px; gap: 8px; font-size: 15px; }
   /* au téléphone, le téléphone, c'est le sien : les notifications se posent sur la photo, comme sur son écran verrouillé */
   .pdt__tel { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }

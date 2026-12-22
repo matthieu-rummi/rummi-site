@@ -28,8 +28,11 @@
   (function () {
     var h = document.documentElement, film = false, police = false;
     function part() { if (film && police) h.classList.add('film-parti'); }
+    /* les photos de la section suivante laissent passer le film : elles viennent quand il joue, au premier défilement, ou 4 s après l'affichage */
+    function suite() { h.classList.add('suite'); }
+    addEventListener('scroll', suite, { once: true, passive: true });
     document.addEventListener('playing', function (e) {
-      if (e.target.classList && e.target.classList.contains('hero__video')) { h.classList.add('film-joue'); film = true; part(); }
+      if (e.target.classList && e.target.classList.contains('hero__video')) { h.classList.add('film-joue'); film = true; part(); suite(); }
     }, true);
     /* les délais courent depuis l'arrivée de la feuille de style : la page ne s'affiche pas avant */
     function visible(e) {
@@ -37,6 +40,7 @@
       function titre() { police = true; part(); }
       document.fonts.load('1em Anton').then(titre, titre);
       setTimeout(function () { h.classList.add('film-parti'); }, 1200);
+      setTimeout(suite, 4000);
       /* filet de sécurité : si GSAP ne charge pas, tout reste visible et à sa place */
       setTimeout(function () { if (!window.gsap) h.classList.add('no-gsap'); }, 2500);
     }
