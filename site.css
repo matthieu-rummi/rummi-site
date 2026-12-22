@@ -3,9 +3,21 @@
    de l'île en aplats francs : le vert de la ravine, le turquoise du bassin, le sable, le curcuma, le rouge des cases.
    Le geste qui revient : « Fait pour toi », écrit à la main, d'une autre main et d'une autre couleur à chaque fois. */
 
-/* ------------------------------------------------------------ polices (toutes dans ce dossier, sauf trois écritures chez Google Fonts) */
+/* ------------------------------------------------------------ polices (toutes dans ce dossier) */
 /* impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. */
 /* impeccable-disable overused-font: Instrument Sans est la police de l'Espace client de Rummi, imposée par le brief (note du site, §5). */
+
+/* les polices sont servies par le site (22/12) : celles de Google, arrivées par deux feuilles à part, laissaient la page vide 1,6 à 1,9 s.
+   Licences : polices/LICENCES.txt */
+@font-face { font-family: "Caveat Brush"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/caveat-brush.woff2) format("woff2"); unicode-range: U+20-21, U+27, U+2c-2e, U+30-3a, U+3f, U+41-5a, U+61-7a, U+b7, U+c0-c2, U+c7-ca, U+cc-ce, U+d2-d4, U+d9-db, U+dd, U+e0-e2, U+e7-ea, U+ec-ee, U+f2-f4, U+f9-fb, U+fd, U+106-109, U+11c-11d, U+122-125, U+134-137, U+139-13c, U+143-146, U+154-157, U+15a-15f, U+162-163, U+174-177, U+179-17a, U+1f4-1f5, U+1f8-1f9, U+228-229, U+300-302, U+327, U+1e08-1e09, U+1e10-1e11, U+1e28-1e29, U+1e30-1e31, U+1e3e-1e3f, U+1e54-1e55, U+1e80-1e83, U+1e90-1e91, U+1ea4-1ea7, U+1ebe-1ec1, U+1ed0-1ed3, U+1ef2-1ef3, U+2019; }
+@font-face { font-family: "Covered By Your Grace"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/covered-by-your-grace.woff2) format("woff2"); unicode-range: U+20-21, U+27, U+2c-2e, U+30-3a, U+3f, U+41-5a, U+61-7a, U+b7, U+c0-c2, U+c7-ca, U+cc-ce, U+d2-d4, U+d9-db, U+dd, U+e0-e2, U+e7-ea, U+ec-ee, U+f2-f4, U+f9-fb, U+fd, U+106-109, U+11c-11d, U+122-125, U+134-137, U+139-13c, U+143-146, U+154-157, U+15a-15f, U+162-163, U+174-177, U+179-17a, U+1f4-1f5, U+1f8-1f9, U+228-229, U+300-302, U+327, U+1e08-1e09, U+1e10-1e11, U+1e28-1e29, U+1e30-1e31, U+1e3e-1e3f, U+1e54-1e55, U+1e80-1e83, U+1e90-1e91, U+1ea4-1ea7, U+1ebe-1ec1, U+1ed0-1ed3, U+1ef2-1ef3, U+2019; }
+@font-face { font-family: "Rock Salt"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/rock-salt.woff2) format("woff2"); unicode-range: U+20-21, U+27, U+2c-2e, U+30-3a, U+3f, U+41-5a, U+61-7a, U+b7, U+c0-c2, U+c7-ca, U+cc-ce, U+d2-d4, U+d9-db, U+dd, U+e0-e2, U+e7-ea, U+ec-ee, U+f2-f4, U+f9-fb, U+fd, U+106-109, U+11c-11d, U+122-125, U+134-137, U+139-13c, U+143-146, U+154-157, U+15a-15f, U+162-163, U+174-177, U+179-17a, U+1f4-1f5, U+1f8-1f9, U+228-229, U+300-302, U+327, U+1e08-1e09, U+1e10-1e11, U+1e28-1e29, U+1e30-1e31, U+1e3e-1e3f, U+1e54-1e55, U+1e80-1e83, U+1e90-1e91, U+1ea4-1ea7, U+1ebe-1ec1, U+1ed0-1ed3, U+1ef2-1ef3, U+2019; }
+@font-face { font-family: "Anton"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/anton.woff2) format("woff2"); }
+@font-face { font-family: "Gochi Hand"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/gochi-hand.woff2) format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(polices/instrument-sans.woff2) format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url(polices/instrument-serif.woff2) format("woff2"); }
+@font-face { font-family: "Nothing You Could Do"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/nothing-you-could-do.woff2) format("woff2"); }
+@font-face { font-family: "Permanent Marker"; font-style: normal; font-weight: 400; font-display: swap; src: url(polices/permanent-marker.woff2) format("woff2"); }
 
 :root {
   --ink: #0d1b2a; --ink-2: #15283c; --ink-3: #1d354d;

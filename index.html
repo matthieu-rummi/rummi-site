@@ -17,8 +17,8 @@
 <!-- impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. -->
 <!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
 <!-- Passe 2 du site commercial (14/12/2026). Page autonome : ses polices, ses images et son film sont dans ce dossier.
-     Seuls appels extérieurs : trois écritures manuscrites chez Google Fonts (sous-ensemble de caractères) et GSAP chez cdnjs. -->
-<!-- ce script passe avant les feuilles de style : placé après, il attendait les polices de Google, et la lecture de la page (donc le film) avec lui (22/12) -->
+     Seul appel extérieur : GSAP chez cdnjs. -->
+<!-- ce script passe avant les feuilles de style : placé après, il attend qu'elles arrivent, et la lecture de la page (donc le film) avec lui (22/12) -->
 <script>
   document.documentElement.classList.add('js');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
@@ -31,9 +31,9 @@
     document.addEventListener('playing', function (e) {
       if (e.target.classList && e.target.classList.contains('hero__video')) { h.classList.add('film-joue'); film = true; part(); }
     }, true);
-    /* les délais courent depuis l'arrivée des polices : la page ne s'affiche pas avant */
+    /* les délais courent depuis l'arrivée de la feuille de style : la page ne s'affiche pas avant */
     function visible(e) {
-      if (e.target.id !== 'polices') return;
+      if (e.target.id !== 'feuille') return;
       function titre() { police = true; part(); }
       document.fonts.load('1em Anton').then(titre, titre);
       setTimeout(function () { h.classList.add('film-parti'); }, 1200);
@@ -44,11 +44,10 @@
     document.addEventListener('error', visible, true);
   })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Covered+By+Your+Grace&family=Rock+Salt&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%C3%A0%C3%A2%C3%A7%C3%A9%C3%A8%C3%AA%C3%AE%C3%B4%C3%B90123456789%20%2C.%27%3A%C2%B7%E2%80%99%21%3F-">
-<link id="polices" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@1&family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="preload" href="polices/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link id="feuille" rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
