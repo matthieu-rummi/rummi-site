@@ -96,6 +96,7 @@ button { font: inherit; color: inherit; }
 .nav__link .ico { transition: transform .25s var(--ease); }
 .nav__link[aria-expanded="true"] .ico { transform: rotate(180deg); }
 .nav__cta { min-height: 44px; font-size: 15px; padding: 0 18px; }
+.nav__login { white-space: nowrap; margin-right: 6px; }   /* DEC-CONNEXION-003 : un lien de la barre, ses couleurs */
 .nav__team { position: relative; }
 .nav__drop { position: absolute; top: calc(100% + 12px); left: -120px; width: min(1000px, calc(100vw - 2 * var(--gut))); color: var(--creme);
              opacity: 0; transform: translateY(8px) scale(.985); transform-origin: 140px 0; transition: opacity .2s ease, transform .25s var(--ease); }
@@ -121,6 +122,10 @@ button { font: inherit; color: inherit; }
 
 /* ------------------------------------------------------------ ① l'ouverture : le film */
 .hero { position: relative; min-height: 100svh; display: grid; align-items: center; color: var(--creme); background: #10241a; overflow: hidden; isolation: isolate; }
+/* elle reste à l'écran 0,55 écran de défilement, le temps que les bandes noires s'ouvrent. Par le CSS, pas par l'épingle de GSAP : celle-ci sortait
+   l'ouverture de la page et l'y remettait à chaque recalcul, ce qui relançait « Relax, » et figeait l'image (Matthieu, 22/12) */
+.motion:not(.no-gsap) .hero { position: sticky; top: 0; }
+.motion:not(.no-gsap) .ouverture::after { content: ""; display: block; height: 55vh; }
 .hero__film { position: absolute; inset: 0; z-index: -1; }
 /* l'image vit dès la première seconde : un lent recul de caméra sur l'affiche puis le film, le temps que le film arrive
    (0,9 à 1,3 s sans cache, mesuré le 21/12) ; affiche et film dans le même cadre, donc aucun saut quand l'un prend le relais (Matthieu, 21/12) */
@@ -589,10 +594,10 @@ html:has(.boite[open]) { overflow: hidden; }
 
 /* ------------------------------------------------------------ les largeurs */
 /* la barre a sept entrées depuis Fonctionnalités, Métiers et À propos (Matthieu, 15/12) : sous 1200 px, le menu */
-@media (max-width: 1199px) { .nav__links { display: none; } .nav__cta { margin-left: auto; } .nav__burger { display: block; margin-left: 4px; } }
+@media (max-width: 1199px) { .nav__links { display: none; } .nav__login { margin-left: auto; } .nav__burger { display: block; margin-left: 4px; } }
 @media (max-width: 1099px) {
   .nav__links { display: none; }
-  .nav__cta { margin-left: auto; }
+  .nav__login { margin-left: auto; }
   .nav__burger { display: block; margin-left: 4px; }
   .hero__lead { max-width: 24em; }
   .hero__shade { background: linear-gradient(90deg, rgb(7 19 13 / .9) 0%, rgb(7 19 13 / .78) 38%, rgb(7 19 13 / .38) 60%, rgb(7 19 13 / 0) 80%), linear-gradient(0deg, rgb(7 19 13 / .5) 0%, rgb(7 19 13 / 0) 28%), linear-gradient(180deg, rgb(7 19 13 / .45) 0%, rgb(7 19 13 / 0) 18%); }
@@ -1149,3 +1154,6 @@ html:has(.boite[open]) { overflow: hidden; }
 .hero__note { margin: 12px 0 0; font-size: 14px; color: rgb(251 244 230 / .85); }
 .motion .hero__note { animation: rise .8s var(--ease) both; animation-delay: 2.95s; }
 .motion:not(.film-parti) .hero__note { animation-play-state: paused; }
+
+/* DEC-CONNEXION-003 : au téléphone, « Se connecter » passe dans le menu */
+@media (max-width: 599px) { .nav__login { display: none; } }

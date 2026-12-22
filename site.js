@@ -166,9 +166,9 @@
   html.classList.add('gsap-ok');
   const EASE = 'power3.out';
 
-  // ① l'ouverture : la section s'arrête le temps d'ouvrir les bandes noires et de faire monter le sous-titre
+  // ① l'ouverture : la section s'arrête (en CSS, `.ouverture`) le temps d'ouvrir les bandes noires et de faire monter le sous-titre
   // (si GSAP arrive après le filet de sécurité, la page est déjà tout ouverte : pas d'intro)
-  if (!html.classList.contains('no-gsap')) gsap.timeline({ scrollTrigger: { id: 'ouverture', trigger: hero, start: 'top top', end: () => '+=' + Math.round(innerHeight * 0.55), pin: true, scrub: 0.6, anticipatePin: 1 } })
+  if (!html.classList.contains('no-gsap')) gsap.timeline({ scrollTrigger: { id: 'ouverture', trigger: '.ouverture', start: 'top top', end: () => '+=' + ($('.ouverture').offsetHeight - hero.offsetHeight), scrub: 0.6 } })
     .to('.bar--t', { yPercent: -100, ease: 'none', duration: 1 }, 0)
     .to('.bar--b', { yPercent: 100, ease: 'none', duration: 1 }, 0)
     .fromTo('.hero__lead', { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, ease: 'power2.out', duration: 0.7 }, 0.25);
@@ -215,7 +215,7 @@
     return out;
   };
   const on = (trigger, start = 'top 72%') => ({ trigger, start, once: true });
-  $$('main > section:not(.hero):not(.metiers) .h2, .fin__t').forEach((h) => {
+  $$('main > section:not(.metiers) .h2, .fin__t').forEach((h) => {
     gsap.from(words(h), { yPercent: 55, autoAlpha: 0, duration: 0.75, ease: EASE, stagger: 0.045, scrollTrigger: on(h, 'top 85%') });
   });
   $$('.equipe__p, .fil__p, .wa__sub, .fin__p').forEach((p) => gsap.from(p, { y: 18, autoAlpha: 0, duration: 0.7, ease: EASE, delay: 0.2, scrollTrigger: on(p, 'top 88%') }));
