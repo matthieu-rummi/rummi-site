@@ -84,10 +84,15 @@
   }
 
   /* ---------------------------------------------------------- le fil : une boucle, une copie muette pour la reprise */
-  $$('[data-track]').forEach((t) => {
-    [...t.children].forEach((c) => { const k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); k.inert = true; $$('img', k).forEach(i => { i.alt = ''; }); t.appendChild(k); });
-  });
+  // la copie se fait à l'approche de la section : faite à l'ouverture, elle chargeait ses quinze images d'un coup, avant le film (22/12)
   const fil = $('.fil');
+  new IntersectionObserver((es, o) => {
+    if (!es[0].isIntersecting) return;
+    o.disconnect();
+    $$('[data-track]').forEach((t) => {
+      [...t.children].forEach((c) => { const k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); k.inert = true; $$('img', k).forEach(i => { i.alt = ''; }); t.appendChild(k); });
+    });
+  }, { rootMargin: '1200px 0px' }).observe(fil);
   new IntersectionObserver((es) => fil.classList.toggle('is-on', es[0].isIntersecting), { threshold: 0 }).observe(fil);   // il part dès que la section entre
   document.addEventListener('click', (e) => {
     const like = e.target.closest('.post__like'); if (!like) return;

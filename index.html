@@ -18,16 +18,10 @@
 <!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
 <!-- Passe 2 du site commercial (14/12/2026). Page autonome : ses polices, ses images et son film sont dans ce dossier.
      Seuls appels extérieurs : trois écritures manuscrites chez Google Fonts (sous-ensemble de caractères) et GSAP chez cdnjs. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Covered+By+Your+Grace&family=Rock+Salt&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%C3%A0%C3%A2%C3%A7%C3%A9%C3%A8%C3%AA%C3%AE%C3%B4%C3%B90123456789%20%2C.%27%3A%C2%B7%E2%80%99%21%3F-">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@1&family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap">
-<link rel="stylesheet" href="site.css">
+<!-- ce script passe avant les feuilles de style : placé après, il attendait les polices de Google, et la lecture de la page (donc le film) avec lui (22/12) -->
 <script>
   document.documentElement.classList.add('js');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
-  /* filet de sécurité : si GSAP ne charge pas, tout reste visible et à sa place */
-  setTimeout(function(){ if (!window.gsap) document.documentElement.classList.add('no-gsap'); }, 2500);
   /* l'ouverture part d'un bloc : le titre attend que le film joue vraiment et que sa police soit là (1,2 s au plus, pour ne jamais
      laisser l'affiche seule sur une connexion lente ; Matthieu, 21/12 : « l'ouverture n'est pas très fluide ») ;
      le film ne se montre qu'une fois lancé, sur son affiche, qui est sa première image */
@@ -37,11 +31,24 @@
     document.addEventListener('playing', function (e) {
       if (e.target.classList && e.target.classList.contains('hero__video')) { h.classList.add('film-joue'); film = true; part(); }
     }, true);
-    if (document.fonts && document.fonts.load) document.fonts.load('1em Anton').then(function () { police = true; part(); }, function () { police = true; part(); });
-    else police = true;
-    setTimeout(function () { h.classList.add('film-parti'); }, 1200);
+    /* les délais courent depuis l'arrivée des polices : la page ne s'affiche pas avant */
+    function visible(e) {
+      if (e.target.id !== 'polices') return;
+      function titre() { police = true; part(); }
+      document.fonts.load('1em Anton').then(titre, titre);
+      setTimeout(function () { h.classList.add('film-parti'); }, 1200);
+      /* filet de sécurité : si GSAP ne charge pas, tout reste visible et à sa place */
+      setTimeout(function () { if (!window.gsap) h.classList.add('no-gsap'); }, 2500);
+    }
+    document.addEventListener('load', visible, true);
+    document.addEventListener('error', visible, true);
   })();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Covered+By+Your+Grace&family=Rock+Salt&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz%C3%A0%C3%A2%C3%A7%C3%A9%C3%A8%C3%AA%C3%AE%C3%B4%C3%B90123456789%20%2C.%27%3A%C2%B7%E2%80%99%21%3F-">
+<link id="polices" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@1&family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
