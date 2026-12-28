@@ -790,6 +790,12 @@ html:has(.boite[open]) { overflow: hidden; }
 .plaque { background: var(--sol); color: var(--sol-t, var(--creme)); font-size: clamp(18px, 11cqi, 32px); padding: .22em .46em .15em;
   box-shadow: inset 0 0 0 3px var(--ink), 0 0 0 3px var(--creme), 0 0 0 5px var(--ink), 0 12px 22px -8px rgb(0 0 0 / .7); }
 .plaque--long { font-size: clamp(15px, 9cqi, 26px); }
+/* « et IA », petit et à la main, à côté d'« Expert Google » (Matthieu, 28/12) */
+.et-ia { display: inline-block; text-transform: none; font-size: .8em; line-height: 1; letter-spacing: 0; color: var(--soleil); transform: rotate(-4deg); }
+.plaque .et-ia { font-size: .74em; }
+.fiche__logos { display: inline-flex; gap: 6px; }
+.fiche__logos img { width: 34px; height: 34px; padding: 7px; border-radius: 50%; background: var(--creme); box-shadow: 0 0 0 2px var(--ink); }
+.plaque:has(.et-ia) { font-size: clamp(14px, 9.6cqi, 28px); }   /* le tout tient dans le cadre */
 
 /* le fil WhatsApp : la bulle « en train d'écrire » (montrée par le script, cachée sans lui) */
 .msg--typing { display: none; gap: 4px; align-items: center; padding: 11px 13px; }
