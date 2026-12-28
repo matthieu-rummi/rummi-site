@@ -12,7 +12,6 @@
 <link rel="icon" href="img/rummi-logo.png">
 <!-- impeccable-disable overused-font: Instrument Sans est la police de l'Espace client de Rummi, imposée par le brief (note du site, §5). -->
 <!-- impeccable-disable repeated-container-text: « Fait pour toi » au-dessus de chaque poste est la copie demandée du menu de SWIPEBY (note du site, §8). -->
-<!-- impeccable-disable italic-serif-display: un mot en Instrument Serif italique dans chaque titre est demandé par le brief (la touche de Blaze, note du site §2 et §5). -->
 <!-- impeccable-disable oversized-h1: l'ouverture est une affiche sur le film, comme chez Blaze ; le titre de Matthieu est donné mot pour mot. -->
 <!-- impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. -->
 <!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
@@ -50,7 +49,6 @@
 </script>
 <link rel="preload" href="polices/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="polices/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link id="feuille" rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -176,7 +174,7 @@
   <div class="hero__bars" aria-hidden="true"><span class="bar bar--t"></span><span class="bar bar--b"></span></div>
   <div class="wrap hero__in">
     <h1 class="hero__t" id="hero-t">
-      <span class="w it" style="--d:.2s">Relax,</span>
+      <span class="w relax" style="--d:.2s">Relax,</span>
       <span class="w" style="--d:1s">ton</span> <span class="w" style="--d:1.12s">marketing</span>
       <span class="w" style="--d:1.9s">est</span> <span class="w" style="--d:1.96s">en</span> <span class="souligne" style="--d:2.02s"><span class="w" style="--d:2.02s">pilote</span> <span class="w" style="--d:2.08s">automatique.</span></span>
     </h1>
@@ -198,7 +196,7 @@
 <section class="pdt" id="pour-qui" aria-labelledby="pdt-t">
   <div class="wrap">
     <div class="pdt__head">
-      <h2 class="h2 pdt__t" id="pdt-t">Une équipe d'agents IA conçue pour les <span class="it">métiers de service.</span></h2>
+      <h2 class="h2 pdt__t" id="pdt-t">Une équipe d'agents IA conçue pour les <span class="surligne surligne--rouge surligne--accent">métiers de service.</span></h2>
       <p class="pdt__p">Pendant que tu bosses, elle remplit ton agenda.</p>
     </div>
     <div class="pdt__scene">
@@ -318,7 +316,7 @@
 <section class="metiers" id="metiers" aria-labelledby="metiers-t">
   <div class="wrap metiers__in">
     <div class="metiers__head">
-      <h2 class="metiers__fin" id="metiers-t"><span class="surligne">Rummi</span> fait <span class="it">tout</span> ce que tu n'as pas <span class="rature"><span class="rature__mot" aria-hidden="true">le temps<svg class="rature__trait" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12C20 8 40 14 60 10S88 9 98 11"/></svg></span><span class="rature__envie" aria-hidden="true">l'envie</span><span class="sr">l'envie</span></span> de faire.</h2>
+      <h2 class="metiers__fin" id="metiers-t"><span class="surligne">Rummi</span> fait tout ce que tu n'as pas <span class="rature"><span class="rature__mot" aria-hidden="true">le temps<svg class="rature__trait" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12C20 8 40 14 60 10S88 9 98 11"/></svg></span><span class="rature__envie" aria-hidden="true">l'envie</span><span class="sr">l'envie</span></span> de faire.</h2>
       <p class="metiers__p">Quand on est entrepreneur, on n'a ni le temps ni les connaissances pour gérer son marketing. Et déléguer&nbsp;? Trop cher.</p>
     </div>
 
@@ -342,7 +340,7 @@
 <section class="equipe" id="equipe" aria-labelledby="equipe-t">
   <div class="wrap">
     <div class="equipe__head">
-      <h2 class="h2" id="equipe-t">Tout un bureau marketing, <span class="it">à ton service.</span></h2>
+      <h2 class="h2" id="equipe-t">Tout un bureau marketing, <span class="surligne surligne--rouge surligne--accent">à&nbsp;ton service.</span></h2>
       <p class="equipe__p">Clique sur une case pour découvrir la fonctionnalité.</p>
     </div>
     <div class="plan">
@@ -505,7 +503,7 @@
 <section class="wa" id="whatsapp" aria-labelledby="wa-t">
   <div class="wrap wa__in">
     <div class="wa__text">
-      <h2 class="h2" id="wa-t">Pilote ton équipe depuis <span class="it">WhatsApp.</span></h2>
+      <h2 class="h2" id="wa-t">Pilote ton équipe depuis <span class="surligne">WhatsApp.</span></h2>
       <p class="wa__sub">Quelques minutes par semaine (promis&nbsp;!).</p>
       <p class="wa__promesse">Aucun logiciel complexe à apprendre&nbsp;: avec Rummi, ton marketing est opérationnel et automatisé dès le lendemain de ton inscription.</p>
     </div>
@@ -542,7 +540,7 @@
      Le même salon de barbier que dans le fil WhatsApp. -->
 <section class="srv" id="services" aria-labelledby="srv-t">
   <div class="wrap">
-    <h2 class="h2 srv__t" id="srv-t">Deviens le commerce que tes clients <span class="it">trouvent.</span> <span class="srv__annot" aria-hidden="true"><span class="srv__annot-t">et adorent</span><svg class="srv__coeur" viewBox="0 0 40 36"><path pathLength="1" d="M20 33.5C9.5 26 3 19 3.5 11.8 3.8 6.9 7.4 3.4 11.6 3.6c3.4.2 6.2 2.3 8.1 5.6C21.8 5.6 25 3.2 28.6 3.3c4.4.2 8.1 3.9 7.9 8.9C36.2 19 30.6 25.6 20 33.5Z"/></svg></span></h2>
+    <h2 class="h2 srv__t" id="srv-t">Deviens le commerce que tes clients <span class="surligne surligne--rouge">trouvent.</span> <span class="srv__annot" aria-hidden="true"><span class="srv__annot-t">et adorent</span><svg class="srv__coeur" viewBox="0 0 40 36"><path pathLength="1" d="M20 33.5C9.5 26 3 19 3.5 11.8 3.8 6.9 7.4 3.4 11.6 3.6c3.4.2 6.2 2.3 8.1 5.6C21.8 5.6 25 3.2 28.6 3.3c4.4.2 8.1 3.9 7.9 8.9C36.2 19 30.6 25.6 20 33.5Z"/></svg></span></h2>
     <div class="srv__grille">
       <article class="srv__carte" style="--fond:#bfe0d2">
         <h3 class="srv__h">Tes publications, programmées</h3>
@@ -711,7 +709,7 @@
 <section class="fil" id="fil" aria-labelledby="fil-t">
   <div class="wrap fil__in">
     <div class="fil__text">
-      <h2 class="h2" id="fil-t">Des publications <span class="it">créatives,</span> livrées chaque semaine.</h2>
+      <h2 class="h2" id="fil-t">Des publications <span class="surligne surligne--accent">créatives,</span> livrées chaque semaine.</h2>
       <p class="fil__p">Ton directeur artistique imagine des visuels et des thématiques à partir des tendances de ton secteur, et y ajoute sa patte créative.</p>
     </div>
     <div class="fil__cols" aria-label="Exemples de publications réalisées par le DA de Rummi">
@@ -745,7 +743,7 @@
 <section class="vs" id="comparatif" aria-labelledby="vs-t">
   <div class="wrap">
     <div class="vs__head">
-      <h2 class="h2" id="vs-t">Pourquoi Rummi&nbsp;? <span class="it">(si tu as toujours un doute)</span></h2>
+      <h2 class="h2" id="vs-t">Pourquoi Rummi&nbsp;? (si tu as toujours <span class="surligne surligne--rouge">un doute</span>)</h2>
     </div>
     <table class="vs__t">
       <caption class="sr">Ce que fait Rummi, comparé aux autres façons de faire ton marketing</caption>
@@ -767,7 +765,7 @@
 <section class="dici" id="dici" aria-labelledby="dici-t">
   <div class="wrap dici__in">
     <div class="dici__text">
-      <h2 class="h2" id="dici-t">Fait à La Réunion, pour le commerce <span class="it">péi.</span></h2>
+      <h2 class="h2" id="dici-t">Fait à La Réunion, pour le commerce <span class="surligne surligne--accent">péi.</span></h2>
       <p class="dici__note">Et Mayotte&nbsp;!!</p>
       <ul class="dici__cards">
         <li style="--r:-2deg">Une équipe humaine qui connaît les îles et leurs réalités.</li>
@@ -787,7 +785,7 @@
   <div class="wrap">
     <div class="tarifs__head">
       <div class="tarifs__titre">
-        <h2 class="h2" id="tarifs-t">Une équipe entière, pour le prix d'un <span class="it">abonnement.</span></h2>
+        <h2 class="h2" id="tarifs-t">Une équipe entière, pour le prix d'un <span class="surligne surligne--rouge">abonnement.</span></h2>
         <p class="tarifs__annot"><svg class="tarifs__fleche" viewBox="0 0 60 50" aria-hidden="true"><path d="M8 44C20 40 38 32 48 10M48 10l4 12M48 10l-11 6"/></svg><span>Ou d'un (mauvais) café par jour…</span></p>
       </div>
       <div class="bascule" role="group" aria-label="Durée">
@@ -853,12 +851,12 @@
 <!-- ⑩ Les questions -->
 <section class="faq" id="questions" aria-labelledby="faq-t">
   <div class="wrap faq__in">
-    <h2 class="h2" id="faq-t">Tes <span class="it">questions.</span></h2>
+    <h2 class="h2" id="faq-t">Tes <span class="surligne">questions.</span></h2>
     <div class="faq__list">
       <details><summary>Je dois savoir me servir des réseaux&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Non. Si tu sais envoyer un message WhatsApp, tu sais te servir de Rummi.</p></details>
-      <details><summary>Qui décide de ce qui est publié&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Toi. Rien ne part sans ton 👍.</p></details>
+      <details><summary>Qui décide de ce qui est publié&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Toi. Tu reçois ta semaine la veille&nbsp;: tu valides, tu changes ou tu refuses. Sans réponse, elle part à l'heure prévue.</p></details>
       <details><summary>Je n'ai pas de photos.<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Ton équipe part de ta fiche Google et de ton site. Tu en envoies quand tu veux.</p></details>
-      <details><summary>C'est fait par une IA&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Oui, et c'est ce qui permet ce prix. Des IA spécialisées, chacune à son poste, et toi qui valides tout.</p></details>
+      <details><summary>C'est fait par une IA&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Oui, et c'est ce qui permet ce prix. Des IA spécialisées, chacune à son poste, et toi qui décides.</p></details>
       <details><summary>Je peux arrêter quand je veux&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sans engagement, oui, à tout moment. Avec l'engagement, le prix est plus bas pendant 12 mois, puis l'abonnement continue au mois.</p></details>
       <details><summary>Ça marche pour mon commerce&nbsp;?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Coiffeur, plombier, électricien, boutique, restaurant, garage&nbsp;: si tes clients viennent du coin, oui.</p></details>
     </div>
@@ -870,7 +868,7 @@
   <img class="fin__img" src="film/riviere-fin.webp" width="1600" height="900" loading="lazy" alt="Le même commerçant, plus loin dans la rivière, son ordinateur sur la table de camping.">
   <div class="fin__shade"></div>
   <div class="wrap fin__in">
-    <h2 class="fin__t" id="fin-t">Ton équipe t'attend sur <span class="it">WhatsApp.</span></h2>
+    <h2 class="fin__t" id="fin-t">Ton équipe t'attend sur <span class="surligne surligne--rouge">WhatsApp.</span></h2>
     <p class="fin__p">Essaye Rummi et reçois tes 3 premières publications gratuitement&nbsp;!</p>
     <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
   </div>

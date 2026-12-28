@@ -215,7 +215,8 @@
         const frag = document.createDocumentFragment();
         n.textContent.split(/([ \n\t]+)/).forEach((p) => { if (!p) return; if (/^[ \n\t]+$/.test(p)) { frag.append(p); return; } const s = document.createElement('span'); s.className = 'w'; s.style.display = 'inline-block'; s.textContent = p; frag.append(s); out.push(s); });
         n.replaceWith(frag);
-      } else if (n.nodeType === 1) { if (getComputedStyle(n).display === 'inline') n.style.display = 'inline-block'; out.push(n); }
+      } else if (n.nodeType === 1 && n.matches('.surligne')) out.push(...words(n));   // il reste en ligne : son trait suit chaque ligne
+      else if (n.nodeType === 1) { if (getComputedStyle(n).display === 'inline') n.style.display = 'inline-block'; out.push(n); }
     });
     return out;
   };
@@ -239,8 +240,8 @@
   const srv = $('.srv');
   ScrollTrigger.create({ trigger: '.srv__grille', start: 'top 70%', once: true,
     onEnter: () => { srv.classList.add('is-vu'); setTimeout(() => srv.classList.add('is-repondu'), 1500); } });
-  // « Rummi » se surligne au feutre cyan quand le titre de la To Do arrive
-  ScrollTrigger.create({ trigger: '#metiers-t', start: 'top 85%', once: true, onEnter: () => $('.metiers').classList.add('is-surligne') });
+  // le mot surligné de chaque titre : le feutre passe une fois, quand le titre arrive
+  $$('.surligne').forEach((s) => ScrollTrigger.create({ trigger: s.closest('h2'), start: 'top 85%', once: true, onEnter: () => s.classList.add('is-trace') }));
   // l'annotation « et adorent » s'écrit à la main sous le titre, une fois que ses mots sont montés
   ScrollTrigger.create({ trigger: '#srv-t', start: 'top 72%', once: true, onEnter: () => setTimeout(() => srv.classList.add('is-annote'), 800) });
   // le téléphone de l'appel manqué sonne une fois, puis le « 1 » et « Raté ! » paraissent

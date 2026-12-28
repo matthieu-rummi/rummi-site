@@ -12,7 +12,6 @@
 <link rel="icon" href="img/rummi-logo.png">
 <!-- impeccable-disable overused-font: Instrument Sans est la police de l'Espace client de Rummi, imposée par le brief (note du site, §5). -->
 <!-- impeccable-disable repeated-container-text: « Fait pour toi » au-dessus de chaque poste est la copie demandée du menu de SWIPEBY (note du site, §8). -->
-<!-- impeccable-disable italic-serif-display: un mot en Instrument Serif italique dans chaque titre est demandé par le brief (la touche de Blaze, note du site §2 et §5). -->
 <!-- impeccable-disable oversized-h1: l'ouverture est une affiche sur le film, comme chez Blaze ; le titre de Matthieu est donné mot pour mot. -->
 <!-- impeccable-disable cramped-padding: faux positif du scan de fichier, sans mise en page ; la marge est sur .wrap (20 à 56 px), le scan dans Chrome à 1440 et 390 ne relève rien. -->
 <!-- impeccable-disable cream-palette: le sable chaud de l'île est une couleur demandée par le brief ; la page alterne sept aplats francs. -->
@@ -20,7 +19,6 @@
      Aucun appel extérieur. -->
 <link rel="preload" href="polices/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="polices/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="pages.css">
 <script>document.documentElement.classList.add('js'); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
@@ -98,7 +96,7 @@
                 <li><svg class="ico" aria-hidden="true"><use href="#i-pouce"/></svg>Le pilotage WhatsApp</li>
                 <li><svg class="ico" aria-hidden="true"><use href="#i-espace"/></svg>Ton Espace client</li>
                 <li><svg class="ico" aria-hidden="true"><use href="#i-prise"/></svg>La mise en service offerte</li>
-                <li><svg class="ico" aria-hidden="true"><use href="#i-pieces"/></svg><span>Les crédits du mois <small>50, 200 ou 400 selon l'offre</small></span></li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-pieces"/></svg><span>Les crédits du mois <small>50, 100 ou 200 selon l'offre</small></span></li>
               </ul>
             </div>
           </div>
@@ -126,7 +124,7 @@
 <section class="fo-tete" aria-labelledby="fo-t">
   <div class="wrap">
     <p class="fo-sur">Fonctionnalités</p>
-    <h1 class="fo-tete__t" id="fo-t">Tout ce que fait <span class="it">ton équipe.</span></h1>
+    <h1 class="fo-tete__t" id="fo-t">Tout ce que fait <span class="surligne surligne--rouge surligne--accent">ton équipe.</span></h1>
     <p class="fo-tete__p">Une équipe marketing complète, menée par l'IA et pilotée depuis WhatsApp. Voici ce qu'elle fait pour ton commerce, chaque semaine, pendant que tu travailles.</p>
     <a class="btn btn--red btn--lg" href="https://app.rummi.fr/inscription">Essayer gratuitement <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
     <nav class="fo-somm" aria-label="Les fonctionnalités">
@@ -138,7 +136,7 @@
 <section class="fo-rang" id="publications" aria-labelledby="fo-pub">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-pub">Tes publications, <span class="it">programmées.</span></h2>
+      <h2 class="fo-h2" id="fo-pub">Tes publications, <span class="surligne surligne--accent">programmées.</span></h2>
       <p>Trois publications par semaine sur Instagram, Facebook et ta fiche Google. Le calendrier se remplit tout seul&nbsp;; toi, tu valides d'un mot.</p>
       <ul class="fo-pts"><li>Un calendrier rempli d'avance</li><li>Les bons jours, aux bonnes heures</li><li>Tu valides depuis WhatsApp</li></ul>
     </div>
@@ -162,7 +160,7 @@
 <section class="fo-rang fo-rang--inverse" id="visuels" aria-labelledby="fo-vis">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-vis">Des visuels <span class="it">à tes couleurs.</span></h2>
+      <h2 class="fo-h2" id="fo-vis">Des visuels <span class="surligne surligne--rouge surligne--accent">à&nbsp;tes couleurs.</span></h2>
       <p>Ton directeur artistique crée des affiches, retouche tes photos et met ton commerce en scène. Chaque visuel porte ton nom, tes couleurs et ton style.</p>
       <ul class="fo-pts"><li>Affiches, photos retouchées, scènes</li><li>Ton logo et ta palette, partout</li><li>Tes vraies photos d'abord</li></ul>
     </div>
@@ -177,7 +175,7 @@
 <section class="fo-rang" id="textes" aria-labelledby="fo-txt">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-txt">Des textes qui <span class="it">donnent envie.</span></h2>
+      <h2 class="fo-h2" id="fo-txt">Des textes qui <span class="surligne">donnent envie.</span></h2>
       <p>Ton rédacteur écrit les légendes, les offres et les réponses dans ta façon de parler. Des phrases courtes, un appel clair, jamais de blabla.</p>
       <ul class="fo-pts"><li>Légendes et hashtags du coin</li><li>Ta façon de parler, pas celle d'une agence</li><li>Un appel à passer, appeler ou réserver</li></ul>
     </div>
@@ -193,7 +191,7 @@
 <section class="fo-rang fo-rang--inverse" id="messages" aria-labelledby="fo-msg">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-msg">Tes messages et commentaires, <span class="it">répondus.</span></h2>
+      <h2 class="fo-h2" id="fo-msg">Tes messages et commentaires, <span class="surligne surligne--rouge surligne--accent">répondus.</span></h2>
       <p>Ne passe plus à côté d'une demande&nbsp;: tes messages et commentaires reçoivent une réponse dans la minute, avec ton ton et tes informations.</p>
       <ul class="fo-pts"><li>Instagram, Facebook et Google</li><li>Une réponse dans la minute</li><li>Ce qui compte remonte sur ton WhatsApp</li></ul>
     </div>
@@ -210,7 +208,7 @@
 <section class="fo-rang" id="google" aria-labelledby="fo-g">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-g">Ta fiche Google, <span class="it">au top.</span></h2>
+      <h2 class="fo-h2" id="fo-g">Ta fiche Google, <span class="surligne">au top.</span></h2>
       <p>Ton expert Google tient ta fiche à jour, publie dessus chaque semaine et répond à tes avis. Ceux qui cherchent ton métier près de chez eux te trouvent.</p>
       <ul class="fo-pts"><li>Horaires, photos et infos à jour</li><li>Des publications sur ta fiche</li><li>Une réponse à chaque avis</li></ul>
     </div>
@@ -232,7 +230,7 @@
 <section class="fo-rang fo-rang--inverse" id="secretaire" aria-labelledby="fo-s">
   <div class="wrap fo-rang__in">
     <div class="fo-rang__txt" data-monte>
-      <h2 class="fo-h2" id="fo-s">Un appel manqué&nbsp;? <span class="it">Ton secrétaire</span> prend rdv.</h2>
+      <h2 class="fo-h2" id="fo-s">Un appel manqué&nbsp;? <span class="surligne surligne--rouge surligne--accent">Ton&nbsp;secrétaire</span> prend rdv.</h2>
       <p>Tu ne perds plus jamais un client parce que tu as les mains prises.</p>
       <ul class="fo-pts"><li>Après un appel manqué, ton client reçoit un message dans la minute</li><li>Ton secrétaire répond à ses questions et prend rdv pour toi</li><li>On prévient tes clients la veille</li></ul>
     </div>
@@ -267,7 +265,7 @@
     </ul>
     <div class="fo-compris" data-monte>
       <p class="fo-compris__t">Compris dans l'abonnement</p>
-      <ul><li>Le pilotage WhatsApp</li><li>Ton Espace client</li><li>La mise en service offerte</li><li>Les crédits du mois&nbsp;: 50, 200 ou 400 selon l'offre</li></ul>
+      <ul><li>Le pilotage WhatsApp</li><li>Ton Espace client</li><li>La mise en service offerte</li><li>Les crédits du mois&nbsp;: 50, 100 ou 200 selon l'offre</li></ul>
     </div>
   </div>
 </section>

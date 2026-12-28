@@ -9,7 +9,6 @@
 /* ------------------------------------------------------------ À propos */
 .ap-tete { padding: calc(var(--nav-h) + 96px) 0 40px; text-align: center; }
 .ap-tete__t { margin: 0 auto; max-width: 13em; font-family: var(--f-display); font-weight: 400; font-size: clamp(44px, 6.2vw, 96px); line-height: .95; text-transform: uppercase; text-wrap: balance; }
-.ap-tete__t .it { color: var(--cyan); }
 .ap-tete__p { margin: 28px auto 0; max-width: 46em; font-size: 18px; line-height: 1.6; color: rgb(251 244 230 / .78); text-wrap: pretty; }
 .ap-manif { margin: 56px auto 0; max-width: 1100px; padding: clamp(28px, 4vw, 48px); border-radius: 22px; background: var(--ink-2); border: 1px solid rgb(251 244 230 / .08); text-align: left; }
 .ap-manif p { margin: 0; font-size: 17.5px; line-height: 1.65; }
@@ -26,13 +25,11 @@
 .ap-temps--inverse > :last-child { order: 2; }
 .ap-temps__n { margin: 0; align-self: start; font-family: var(--f-display); font-size: 64px; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px rgb(251 244 230 / .45); }
 .ap-temps__t { margin: 0 0 14px; font-family: var(--f-display); font-weight: 400; font-size: clamp(36px, 4vw, 64px); line-height: .98; text-transform: uppercase; text-wrap: balance; }
-.ap-temps__t .it, .ap-bascule .it { color: var(--cyan); }
 .ap-temps__txt p { margin: 0; max-width: 32em; font-size: 18px; line-height: 1.6; color: rgb(251 244 230 / .78); }
 .ap-temps__vis { position: relative; margin: 0; justify-self: center; display: grid; place-items: center; width: min(100%, 300px); aspect-ratio: 1; border-radius: 50%; background: var(--c); }
 .ap-temps__vis svg { width: 62%; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .ap-note { position: absolute; right: -14px; bottom: -30px; margin: 0; font-family: var(--f-caveat); font-size: 30px; line-height: 1; color: var(--curcuma); transform: rotate(-6deg); }
-.ap-bascule { margin: 40px 0; padding: 56px 0; border-top: 1px solid rgb(251 244 230 / .1); text-align: center; font-family: var(--f-display); font-size: clamp(48px, 7vw, 112px); line-height: .95; text-transform: uppercase; }
-.ap-bascule .surligne { color: var(--ink); }
+.ap-bascule { margin: 40px 0; padding: 56px 0; border-top: 1px solid rgb(251 244 230 / .1); text-align: center; font-family: var(--f-display); font-size: clamp(48px, 7vw, 112px); line-height: 1.05; text-transform: uppercase; }
 .ap-equipe { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .ap-equipe li { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 14px; background: var(--c); color: var(--ink); font-weight: 700; font-size: 15px; }
 .ap-equipe .ico { flex: none; width: 22px; height: 22px; }
@@ -75,7 +72,6 @@
 .fo-tete { padding: calc(var(--nav-h) + 80px) 0 64px; text-align: center; }
 .fo-sur { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--red); }
 .fo-tete__t { margin: 0 auto; font-family: var(--f-display); font-weight: 400; font-size: clamp(44px, 6vw, 92px); line-height: .95; text-transform: uppercase; text-wrap: balance; }
-.fo-tete__t .it, .fo-h2 .it { color: var(--red); }
 .fo-tete__p { margin: 22px auto 30px; max-width: 40em; font-size: 18px; line-height: 1.6; color: var(--texte-2); }
 .fo-somm { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 40px; }
 .fo-somm a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--creme); border: 1px solid rgb(13 27 42 / .12); color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none; transition: background-color .2s, transform .2s var(--ease); }
